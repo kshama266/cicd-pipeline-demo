@@ -39,7 +39,7 @@ jobs:
         run: pytest
   build:
     runs-on: ubuntu-latest
-    needs: ___
+    needs: test
     steps:
       - uses: actions/checkout@v4
 
